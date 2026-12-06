@@ -2,6 +2,8 @@
 title: "Trying Human Brain Hacks on Agents, Part 1: Side Quests"
 layout: post
 date: 2026-12-06 00:00
+image: /assets/images/notes/heroes/breaking-the-loop.jpg
+headerImage: true
 tag:
 - ai
 - llm

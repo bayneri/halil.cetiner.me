@@ -2,6 +2,8 @@
 title: "Trying Human Brain Hacks on Agents, Part 2: You’re Doing Well"
 layout: post
 date: 2026-12-06 10:00
+image: /assets/images/notes/heroes/youre-doing-well.jpg
+headerImage: true
 tag:
 - ai
 - llm
