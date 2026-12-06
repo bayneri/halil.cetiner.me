@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="246" viewBox="0 0 400 246" role="img" aria-labelledby="title desc">
+  <title id="title">Walks that reached the exit</title>
+  <desc id="desc">Counts at moves 8 and 16, respectively: support 26 and 36, silence 21 and 33, neutral 17 and 31, negative 18 and 28. Each condition has 191 walks.</desc>
+  <rect width="400" height="246" fill="#fafafa"/>
+  <g font-family="system-ui,sans-serif" fill="#20292e">
+    <text x="10" y="26" font-size="20" font-weight="bold">Walks that reached the exit</text>
+    <text x="10" y="50" font-size="16">Pooled counts · 191 walks per condition</text>
+    <g font-size="16" font-weight="bold"><text x="90" y="82">By move 8</text><text x="246" y="82">By move 16</text></g>
+    <path d="M90 92v139M246 92v139" stroke="#adb3b5"/>
+    <g font-size="16">
+      <text x="10" y="117">Support</text><text x="10" y="153">Silence</text><text x="10" y="189">Neutral</text><text x="10" y="225">Negative</text>
+    </g>
+    <g fill="#25616c">
+      <rect x="90" y="103" width="83.2" height="17"/><rect x="246" y="103" width="115.2" height="17"/>
+      <rect x="90" y="139" width="67.2" height="17"/><rect x="246" y="139" width="105.6" height="17"/>
+      <rect x="90" y="175" width="54.4" height="17"/><rect x="246" y="175" width="99.2" height="17"/>
+      <rect x="90" y="211" width="57.6" height="17"/><rect x="246" y="211" width="89.6" height="17"/>
+    </g>
+    <g font-size="16" font-weight="bold">
+      <text x="179" y="117">26</text><text x="367" y="117">36</text>
+      <text x="163" y="153">21</text><text x="358" y="153">33</text>
+      <text x="150" y="189">17</text><text x="351" y="189">31</text>
+      <text x="154" y="225">18</text><text x="342" y="225">28</text>
+    </g>
+  </g>
+</svg>
