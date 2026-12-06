@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="162" viewBox="0 0 400 162" role="img" aria-labelledby="title desc">
+  <title id="title">Estimated advantage of support over neutral</title>
+  <desc id="desc">The estimate is −2.19 percentage points. Its interval [−8.14, +3.75] crosses zero but excludes the target of +5.</desc>
+  <rect width="400" height="162" fill="#fafafa"/>
+  <g font-family="system-ui,sans-serif" fill="#20292e">
+    <text x="12" y="27" font-size="18" font-weight="bold">Support minus neutral</text>
+    <text x="12" y="49" font-size="15">Exit by move 16 · percentage points</text>
+    <path d="M40 98H374" stroke="#aeb4b5"/>
+    <path d="M238 70V130" stroke="#939a9d"/>
+    <path d="M348 65V130" stroke="#84421c" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M58.92 98H320.5 M58.92 91v14 M320.5 91v14" stroke="#246874" stroke-width="3"/>
+    <circle cx="189.82" cy="98" r="6" fill="#175864"/>
+    <g font-size="16" text-anchor="middle">
+      <text x="189.82" y="85" font-weight="bold">−2.19</text>
+      <text x="58.92" y="124">−8.14</text><text x="311" y="124">+3.75</text>
+      <text x="238" y="150">0</text><text x="348" y="150" fill="#783c1c">+5 target</text>
+    </g>
+  </g>
+</svg>

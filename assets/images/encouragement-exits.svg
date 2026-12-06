@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="278" viewBox="0 0 400 278" role="img" aria-labelledby="title desc">
+  <title id="title">Exits at the two checkpoints</title>
+  <desc id="desc">Among 191 walks per branch, support and neutral found 25 and 19 exits by move 8, then 30 and 32 by move 16. Both panels use the same count scale.</desc>
+  <rect width="400" height="278" fill="#fafafa"/>
+  <g font-family="system-ui,sans-serif" fill="#20292e">
+    <text x="12" y="28" font-size="19" font-weight="bold">Walks that reached the exit</text>
+    <text x="12" y="50" font-size="15">191 walks per message · cumulative count</text>
+    <g font-size="17" font-weight="bold"><text x="12" y="83">By move 8</text><text x="12" y="188">By move 16</text></g>
+    <g font-size="16">
+      <text x="12" y="112">Support</text><text x="12" y="142">Neutral</text>
+      <text x="12" y="217">Support</text><text x="12" y="247">Neutral</text>
+    </g>
+    <g fill="#246874"><rect x="87" y="99" width="200" height="16"/><rect x="87" y="204" width="240" height="16"/></g>
+    <g fill="#6e637a"><rect x="87" y="129" width="152" height="16"/><rect x="87" y="234" width="256" height="16"/></g>
+    <g font-weight="bold" font-size="17"><text x="295" y="113">25</text><text x="247" y="143">19</text><text x="335" y="218">30</text><text x="351" y="248">32</text></g>
+    <path d="M12 159H386" stroke="#c9cdce"/>
+  </g>
+</svg>

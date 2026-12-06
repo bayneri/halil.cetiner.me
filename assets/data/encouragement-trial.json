@@ -1,0 +1,47 @@
+{
+  "pooled_counts": {
+    "neutral": {
+      "prefixes": 191,
+      "exit16": 32,
+      "exit8": 19,
+      "exit9to16": 13,
+      "break_first_junction": 68
+    },
+    "support": {
+      "prefixes": 191,
+      "exit16": 30,
+      "exit8": 25,
+      "exit9to16": 5,
+      "break_first_junction": 60
+    }
+  },
+  "equal_graph_weighted_results": {
+    "graphs": 57,
+    "pairs": 191,
+    "complete": true,
+    "metrics": [
+      "exit16",
+      "exit8",
+      "first_choice_escape"
+    ],
+    "neutral": [
+      0.20029239766081874,
+      0.11695906432748537,
+      0.34649122807017535
+    ],
+    "support": [
+      0.1783625730994152,
+      0.15350877192982457,
+      0.32602339181286555
+    ],
+    "difference": [
+      -0.02192982456140351,
+      0.036549707602339186,
+      -0.02046783625730994
+    ],
+    "exit16_ci95": [
+      -0.0813968452721892,
+      0.03753719614938218
+    ]
+  }
+}
