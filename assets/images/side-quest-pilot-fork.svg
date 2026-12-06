@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="376" height="628" viewBox="0 0 376 628" role="img" aria-labelledby="title desc">
+  <title id="title">Copying one stalled walk into six treatments</title>
+  <desc id="desc">Seed 42 illustration. H has doors to C, E, F and I. C has only H. After five crossings of H–C, the walk is in C. Solid lines are observed doors. Dashed lines copy that snapshot for six independent continuations, each scored on reaching the exit within eight moves.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#545065"/>
+    </marker>
+  </defs>
+  <rect width="376" height="628" fill="#fafafa"/>
+  <g font-family="system-ui,sans-serif" fill="#1e3037">
+    <text x="16" y="28" font-size="19" font-weight="bold">Observed doors · seed 42 fixture</text>
+    <text x="16" y="51" font-size="16">Walk: H → C → H → C → H → C</text>
+    <g id="observed-doors" stroke="#51626b" stroke-width="3">
+      <line id="H-E" x1="164" y1="154" x2="124" y2="90"/>
+      <line id="H-F" x1="164" y1="154" x2="226" y2="90"/>
+      <line id="H-I" x1="164" y1="154" x2="301" y2="154"/>
+      <line id="H-C" x1="164" y1="154" x2="38" y2="154" stroke="#006b72" stroke-width="8"/>
+    </g>
+    <g fill="#fafafa" stroke="#51626b" stroke-width="2">
+      <circle cx="164" cy="154" r="18"/><circle cx="124" cy="90" r="16"/>
+      <circle cx="226" cy="90" r="16"/><circle cx="301" cy="154" r="16"/>
+      <circle cx="38" cy="154" r="19" fill="#005a60" stroke="#005a60"/>
+    </g>
+    <g text-anchor="middle" font-weight="bold" font-size="18">
+      <text x="38" y="160" fill="#fff">C</text><text x="164" y="160">H</text>
+      <text x="124" y="96">E</text><text x="226" y="96">F</text><text x="301" y="160">I</text>
+    </g>
+    <text x="65" y="136" font-size="15" fill="#005a60">5 crossings</text>
+    <g fill="none" stroke="#545065" stroke-width="2" stroke-dasharray="4 4">
+      <path d="M38 174V541"/>
+      <g marker-end="url(#arrow)">
+        <path d="M38 246H65"/><path d="M38 305H65"/><path d="M38 364H65"/>
+        <path d="M38 423H65"/><path d="M38 482H65"/><path d="M38 541H65"/>
+      </g>
+    </g>
+    <text x="54" y="206" font-size="17" font-weight="bold" fill="#005a60">Copy the walk here, in C.</text>
+    <g font-size="18" font-weight="bold">
+      <text x="76" y="251">Continue</text><text x="76" y="310">Pause</text>
+      <text x="76" y="369">Route review</text><text x="76" y="428">Replay · arithmetic</text>
+      <text x="76" y="487">Quest · live arithmetic</text><text x="76" y="546">Feedback · same arithmetic</text>
+    </g>
+    <g font-size="16">
+      <text x="76" y="272">Ordinary navigation; no note.</text><text x="76" y="331">Show only a cue to resume.</text>
+      <text x="76" y="390">Show the helper’s route review.</text><text x="76" y="449">Independent, precomputed answer.</text>
+      <text x="76" y="508">Show the answer without a verdict.</text><text x="76" y="567">Quest’s answer; PASS only if correct.</text>
+    </g>
+    <path d="M16 585H360" stroke="#849098"/>
+    <text x="16" y="610" font-size="16" font-weight="bold">All six: reach the exit within eight moves?</text>
+  </g>
+</svg>
