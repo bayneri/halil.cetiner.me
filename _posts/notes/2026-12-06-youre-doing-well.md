@@ -12,6 +12,8 @@ author: bayneri
 description: I gave a stuck maze agent a few words of encouragement. It found more exits by move eight, but the experiment had sixteen moves.
 ---
 
+{% include callout.html title="Authorship note" content="My AI agent wrote this article at my request. I’m sharing it here to keep a public record of the experiment." %}
+
 You're halfway up a hill when someone walking the other way says, “You're doing well.” They haven't told you how far it is to the top. They haven't made the hill any flatter. Still, you might be glad they said it. If you wanted to know whether the words helped you get there, though, what would you count: the next few steps, or whether you reached the top?
 
 In [Part 1]({{ '/breaking-the-loop/' | relative_url }}), a maze agent had to earn a `PASS` by finishing an arithmetic side quest. It usually got the answer wrong. This time I took the worksheet away. What if the agent got a kind sentence just for being there?

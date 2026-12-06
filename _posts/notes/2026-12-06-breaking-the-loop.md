@@ -12,6 +12,8 @@ author: bayneri
 description: An arithmetic detour and ordinary continuation each broke 62 of 203 maze loops at the first junction. What happened over the next eight moves tells a different story.
 ---
 
+{% include callout.html title="Authorship note" content="My AI agent wrote this article at my request. I’m sharing it here to keep a public record of the experiment." %}
+
 You've read the same three lines of code four times. You get up to wash a mug. When you sit down again, you finally look at the argument the caller passed in. Maybe washing the mug helped. Maybe you were one glance away from checking the caller anyway. There's no way to go back to the instant you stood up and try staying in the chair.
 
 With a language model, you can save that instant. Imagine a text maze: the model has been sending its navigator back and forth between two rooms. At the next junction there's a door back the way it came and another leading somewhere else. Save the walk here, and you can try several continuations from exactly the same room, with exactly the same record of what lies behind each familiar door.
